@@ -49,7 +49,6 @@ function createLivenessController(
   isPong: LivenessOptions["isPong"],
   onTimeout: () => void,
 ): LivenessController {
-
   let intervalId: ReturnType<typeof setInterval> | null = null;
   let timeoutId: ReturnType<typeof setTimeout> | null = null;
   let sendPingRef: (() => void) | null = null;
