@@ -12,7 +12,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "ws": "^8.23.0"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@eslint/js": "^9",
@@ -23,7 +23,7 @@
     "globals": "^16",
     "prettier": "^3",
     "tsx": "^4",
-    "typescript": "^5",
+    "typescript": "^6",
     "typescript-eslint": "^8"
   }
 }
